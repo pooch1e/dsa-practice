@@ -4,7 +4,7 @@
 Frequency Counting Pattern ⭐
 When to use: Count occurrences of elements */
 
-const countFreq = (array) => {
+module.exports =countFreq = (array) => {
   let frequencyCount = {};
 
   for (const item of array) {
@@ -13,6 +13,10 @@ const countFreq = (array) => {
   return frequencyCount;
 };
 
-//eg [1,2,2,3,3,3]
+/* Two Pointer Technique ⭐
+When to use: Compare elements from both ends, find pairs, reverse
+Pattern 1: Opposite Ends */
 
-console.log(countFreq([1, 2, 2, 3, 3, 3])); 
+
+
+
