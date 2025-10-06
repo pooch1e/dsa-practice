@@ -31,12 +31,10 @@ const groupAnagrams = (arr) => {
       groups[key] = [];
     }
     groups[key].push(word);
-    
   }
   return Object.values(groups); // returns AS array
 };
 
 //Pattern 3 Caching/LUT
-
 
 module.exports = { countFrequencies, groupAnagrams };
