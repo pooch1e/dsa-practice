@@ -9,7 +9,6 @@ const Agents = [
 const Jobs = [
   { id: 'job-1', agentId: 'troy', startHour: 8 },
   { id: 'job-2', agentId: 'troy', startHour: 10 },
-  ,
   { id: 'job-3', agentId: 'frank', startHour: 12 },
 ];
 
